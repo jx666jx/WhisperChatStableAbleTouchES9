@@ -153,3 +153,11 @@ Applications must launch in the correct order with specific profiles, project fi
 ### Hardware
 
 - **Mac Studio M2 Ultra** - 128GB RAM
+
+---
+
+## Live Streams
+
+| date       | url                                                                                   | notes                  |
+| ---------- | ------------------------------------------------------------------------------------- | ---------------------- |
+| 2025-02-08 | [@jxsmith666 - modular is ending the world](https://www.youtube.com/live/FCFYyc2Gp0U) | POC functionality test |
